@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Miguel
 
-<!--
-**MiguelTenreiro/MiguelTenreiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning web development and cybersecurity, and I'm about to start a university course in cybersecurity and programming. I'm Portuguese, based in Norway, and I'm moving into tech after working in hospitality as a waiter, bartender, team leader and manager. I also trained as an IT maintenance technician.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Security:** TryHackMe and OverTheWire's Bandit
+- **Linux:** Kali Linux and the command line
+- **Web:** HTML and CSS, through freeCodeCamp
+- **Python:** through CS50P
+
+## Where to look
+
+- [learning-journey](https://github.com/MiguelTenreiro/learning-journey): my notes on web development, Linux and security
+
+## Languages
+
+Portuguese, English and Spanish
