@@ -12,6 +12,7 @@ I'm learning web development and cybersecurity, and I'm about to start a univers
 ## Where to look
 
 - [learning-journey](https://github.com/MiguelTenreiro/learning-journey): my notes on web development, Linux and security
+- [TryHackMe](https://tryhackme.com/p/MiguelTenreiro): the rooms I have completed
 
 ## Languages
 
